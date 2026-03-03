@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>FocusForce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginScreen" class="center">
+  <h1>FocusForce</h1>
+  <input type="text" id="username" placeholder="Digite seu nome">
+  <button onclick="login()">Entrar</button>
+</div>
+
+<div id="app" class="hidden">
+
+<header>
+  <h2 id="welcome"></h2>
+  <div class="levelBox">
+    Nível <span id="level">1</span> • XP <span id="xp">0</span>
+  </div>
+</header>
+
+<section class="grid">
+
+<div class="card">
+  <h3>Pomodoro</h3>
+  <div id="timer">25:00</div>
+  <button onclick="startTimer()">Iniciar</button>
+  <button onclick="resetTimer()">Resetar</button>
+</div>
+
+<div class="card">
+  <h3>Anotações</h3>
+  <textarea id="noteInput"></textarea>
+  <button onclick="addNote()">Salvar</button>
+  <ul id="notesList"></ul>
+</div>
+
+<div class="card">
+  <h3>Treino</h3>
+  <ul>
+    <li><input type="checkbox" onchange="gainXP(10)"> Flexões</li>
+    <li><input type="checkbox" onchange="gainXP(10)"> Agachamentos</li>
+    <li><input type="checkbox" onchange="gainXP(15)"> Prancha</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>Streak</h3>
+  <p>Dias focado: <span id="streak">0</span></p>
+</div>
+
+</section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
